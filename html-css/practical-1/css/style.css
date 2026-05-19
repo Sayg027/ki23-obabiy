@@ -1,0 +1,217 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #e6e6e6;
+    font-family: Arial, sans-serif;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 0;
+}
+
+.book {
+    width: 430px;
+    height: 680px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+    position: relative;
+}
+
+/* =========================
+   COVER 1
+========================= */
+
+.cover1 {
+    background: #8d2b2b;
+    color: #f4f0ea;
+    font-family: Georgia, "Times New Roman", serif;
+    text-align: center;
+    padding: 26px 24px;
+}
+
+.cover1-top {
+    font-size: 15px;
+    letter-spacing: 1px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.cover1-title {
+    margin-top: 150px;
+    font-size: 36px;
+    line-height: 1.7;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 3px rgba(0, 0, 0, 0.3);
+}
+
+.cover1-author {
+    margin-top: 120px;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.cover1-bottom {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 28px;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   COVER 2
+========================= */
+
+.cover2 {
+    background: #0e2a63;
+    color: #ffffff;
+    font-family: Georgia, "Times New Roman", serif;
+    padding: 40px 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.cover2-title-block {
+    margin-top: 30px;
+}
+
+.cover2-line {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.45);
+    margin: 12px 0;
+}
+
+.cover2-title {
+    text-align: center;
+    font-size: 52px;
+    line-height: 1.15;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.cover2-author {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+/* =========================
+   COVER 3
+========================= */
+
+.cover3 {
+    background: #ffffff;
+    font-family: Georgia, "Times New Roman", serif;
+    position: relative;
+}
+
+.cover3-red {
+    background: #b0151b;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 24px;
+    font-size: 42px;
+}
+
+.top-red {
+    height: 90px;
+}
+
+.white-one {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    padding-left: 24px;
+    font-size: 42px;
+    color: #222;
+    background: #f5f5f5;
+}
+
+.middle-red {
+    height: 95px;
+}
+
+.cover3-label {
+    width: 130px;
+    height: 40px;
+    background: #111;
+    color: #fff;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 0;
+}
+
+.cover3-blue {
+    background: #003f8c;
+    height: calc(100% - 305px);
+    position: relative;
+}
+
+.cover3-author {
+    position: absolute;
+    bottom: 55px;
+    width: 100%;
+    text-align: center;
+    color: #f2f2f2;
+    font-size: 38px;
+}
+
+/* =========================
+   INDEX PAGE
+========================= */
+
+.index-page {
+    max-width: 760px;
+    margin: 80px auto;
+    padding: 40px;
+    background: white;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.index-page h1 {
+    margin-bottom: 16px;
+    font-size: 32px;
+}
+
+.index-page p {
+    margin-bottom: 28px;
+    font-size: 18px;
+    color: #333;
+}
+
+.index-links {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.index-links a {
+    display: block;
+    padding: 16px 18px;
+    background: #f0f0f0;
+    color: #111;
+    text-decoration: none;
+    font-size: 18px;
+    border-left: 5px solid #0e2a63;
+}
+
+.index-links a:hover {
+    background: #e0e0e0;
+}
