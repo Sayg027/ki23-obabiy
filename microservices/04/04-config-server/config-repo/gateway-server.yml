@@ -1,0 +1,18 @@
+server:
+  port: 8072
+
+eureka:
+  instance:
+    preferIpAddress: true
+  client:
+    fetchRegistry: true
+    registerWithEureka: true
+    registryFetchIntervalSeconds: 5
+    serviceUrl:
+      defaultZone: http://eureka-server:8071/eureka/
+
+spring:
+  cloud:
+    loadbalancer:
+      cache:
+        ttl: 5s

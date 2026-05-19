@@ -1,0 +1,25 @@
+services:
+  config-server:
+    image: "kibit/config-server:0.0.1"
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: "config-server"
+    ports:
+      - "8079:8079"
+    healthcheck:
+      test: curl --fail --silent http://localhost:8079/actuator/health/readiness | grep UP || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    deploy:
+      resources:
+        limits:
+          memory: 1024M
+    networks:
+      - lms_network
+
+networks:
+  lms_network:
+    driver: bridge

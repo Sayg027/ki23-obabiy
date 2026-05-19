@@ -1,0 +1,7 @@
+score:
+  message: "Welcome to Kibit score (dev)"
+  contacts:
+    name: "Kibit score (dev)"
+    email: "devsupport@kibit.edu.ua"
+  phones:
+    - 1234567890

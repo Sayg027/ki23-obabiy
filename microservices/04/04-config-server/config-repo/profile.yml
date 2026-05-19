@@ -1,0 +1,7 @@
+profile:
+  message: "Welcome to Kibit profile (dev)"
+  contacts:
+    name: "Kibit profile (dev)"
+    email: "devsupport@kibit.edu.ua"
+  phones:
+    - 1234567890

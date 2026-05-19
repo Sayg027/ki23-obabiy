@@ -1,0 +1,9 @@
+profile:
+  message: "Welcome to Kibit profile"
+  contacts:
+    name: "Kibit profile"
+    email: "support@kibit.edu.ua"
+  phones:
+    - 1234567890
+    - 0987612345
+    - 1234512345

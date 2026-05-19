@@ -1,0 +1,9 @@
+score:
+  message: "Welcome to Kibit score"
+  contacts:
+    name: "Kibit score"
+    email: "support@kibit.edu.ua"
+  phones:
+    - 1234567890
+    - 0987612345
+    - 1234512345

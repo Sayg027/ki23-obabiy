@@ -1,0 +1,32 @@
+services:
+  gateway-server:
+    image: "kibit/gateway-server:0.0.1"
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: "gateway-server"
+    ports:
+      - "8072:8072"
+    healthcheck:
+      test: curl --fail --silent http://localhost:8072/actuator/health/readiness | grep UP || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    deploy:
+      resources:
+        limits:
+          memory: 1024M
+    depends_on:
+      profile:
+        condition: service_healthy
+      score:
+        condition: service_healthy
+      assessment:
+        condition: service_healthy
+    networks:
+      - lms_network
+
+networks:
+  lms_network:
+    driver: bridge

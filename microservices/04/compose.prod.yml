@@ -1,0 +1,12 @@
+services:
+  profile:
+    environment:
+      SPRING_PROFILES_ACTIVE: "${SPRING_PROFILE}"
+
+  score:
+    environment:
+      SPRING_PROFILES_ACTIVE: "${SPRING_PROFILE}"
+
+  assessment:
+    environment:
+      SPRING_PROFILES_ACTIVE: "${SPRING_PROFILE}"

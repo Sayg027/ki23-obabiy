@@ -1,0 +1,28 @@
+services:
+  eureka-server:
+    image: "kibit/eureka-server:0.0.1"
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: "eureka-server"
+    ports:
+      - "8071:8071"
+    healthcheck:
+      test: curl --fail --silent http://localhost:8071/actuator/health/readiness | grep UP || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    deploy:
+      resources:
+        limits:
+          memory: 1024M
+    depends_on:
+      config-server:
+        condition: service_healthy
+    networks:
+      - lms_network
+
+networks:
+  lms_network:
+    driver: bridge
