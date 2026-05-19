@@ -1,0 +1,7 @@
+include:
+  - ./03-config-server/docker-compose.yml
+  - ./03-eureka-server/docker-compose.yml
+  - ./03-gateway-server/docker-compose.yml
+  - ./03-profile/docker-compose.yml
+  - ./03-score/docker-compose.yml
+  - ./03-assessment/docker-compose.yml

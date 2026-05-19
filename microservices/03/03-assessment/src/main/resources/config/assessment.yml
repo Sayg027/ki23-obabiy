@@ -1,0 +1,7 @@
+assessment:
+  message: "Welcome to Kibit assessment (dev)"
+  contacts:
+    name: "Kibit assessment (dev)"
+    email: "devsupport@kibit.edu.ua"
+  phones:
+    - 1234567890
