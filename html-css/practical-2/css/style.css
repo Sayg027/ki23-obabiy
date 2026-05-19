@@ -1,0 +1,192 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #d9d9d9;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+}
+
+.resume {
+  width: 900px;
+  min-height: 1160px;
+  margin: 40px auto;
+  background: #ffffff;
+  display: grid;
+  grid-template-columns: 61% 39%;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+  overflow: hidden;
+}
+
+.left-side {
+  padding: 60px 42px 45px 0;
+}
+
+.name-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 58px;
+}
+
+.accent-block {
+  width: 52px;
+  height: 36px;
+  background: #f8c400;
+  border-radius: 0 5px 5px 0;
+  margin-right: 28px;
+}
+
+h1 {
+  font-size: 48px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.section {
+  margin-left: 78px;
+  margin-bottom: 26px;
+}
+
+.section h2,
+.side-section h2 {
+  font-size: 34px;
+  line-height: 1;
+  margin-bottom: 20px;
+  font-weight: 800;
+  color: #030303;
+}
+
+.section p {
+  font-size: 17px;
+  line-height: 1.45;
+  color: #555;
+}
+
+.summary p {
+  text-align: justify;
+}
+
+.job {
+  margin-bottom: 24px;
+}
+
+.job h3 {
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 500;
+  color: #333;
+}
+
+.job h3 span {
+  font-weight: 400;
+}
+
+.place {
+  color: #555;
+  margin-bottom: 8px;
+}
+
+ul {
+  margin-left: 32px;
+}
+
+li {
+  font-size: 18px;
+  line-height: 1.32;
+  color: #555;
+  padding-left: 8px;
+  margin-bottom: 8px;
+}
+
+.right-side {
+  position: relative;
+  padding-bottom: 35px;
+}
+
+.photo-wrap {
+  height: 340px;
+  overflow: hidden;
+  background: #eeeeee;
+}
+
+.photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.yellow-corner {
+  width: 64px;
+  height: 46px;
+  background: #f8c400;
+  border-radius: 7px 0 0 7px;
+  position: absolute;
+  right: 0;
+  top: 320px;
+}
+
+.side-section {
+  padding: 0 36px;
+  margin-top: 32px;
+}
+
+.contact {
+  margin-top: 42px;
+}
+
+.contact p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #666;
+}
+
+.skill {
+  margin-bottom: 18px;
+}
+
+.skill p {
+  color: #777;
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.dots {
+  display: flex;
+  gap: 6px;
+}
+
+.dots span,
+.dots i {
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  display: block;
+}
+
+.dots span {
+  background: #f8c400;
+}
+
+.dots i {
+  background: #d4d4d4;
+}
+
+@media (max-width: 950px) {
+  .resume {
+    width: 94%;
+  }
+
+  h1 {
+    font-size: 42px;
+  }
+
+  .section h2,
+  .side-section h2 {
+    font-size: 30px;
+  }
+}
